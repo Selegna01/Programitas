@@ -16,6 +16,4 @@ if repos:
     for idx, repo in enumerate(repos, 1):
         peint(f"{idx}. {repo}")
 
-    else: 
-        print("No GitHub repositories foun in C:\\git ")
-        print("Pleade provide a GitHub respository ")
+  
